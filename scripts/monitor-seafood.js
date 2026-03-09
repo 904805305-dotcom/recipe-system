@@ -6,6 +6,7 @@
  * 并发送到飞书
  */
 
+require('dotenv').config({ path: '/workspace/projects/.env' });
 const axios = require('axios');
 
 // 配置
