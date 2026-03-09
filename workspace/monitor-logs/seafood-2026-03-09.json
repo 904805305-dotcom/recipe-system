@@ -1,167 +1,135 @@
 {
-  "date": "2026-03-09T15:06:25.536Z",
+  "date": "2026-03-09T15:10:34.949Z",
   "products": [
     {
-      "name": "鳕鱼预制菜",
+      "name": "深海鲜鱼新品",
       "platform": "盒马",
-      "price": "¥110.47",
+      "price": "¥102.89",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选深海鲜鱼新品，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068776059"
+      "url": "https://盒马.com/product/1773069019513",
+      "category": "其他海鲜"
     },
     {
-      "name": "虾预制菜",
+      "name": "即食虾仁",
       "platform": "盒马",
-      "price": "¥73.35",
+      "price": "¥147.87",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选即食虾仁，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068776561"
+      "url": "https://盒马.com/product/1773069020015",
+      "category": "虾类"
     },
     {
-      "name": "三文鱼预制菜",
+      "name": "新鲜三文鱼片",
       "platform": "盒马",
-      "price": "¥109.30",
+      "price": "¥62.19",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选新鲜三文鱼片，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068777062"
+      "url": "https://盒马.com/product/1773069020516",
+      "category": "三文鱼类"
     },
     {
-      "name": "油炸虾",
+      "name": "进口鳕鱼排",
       "platform": "盒马",
-      "price": "¥125.65",
+      "price": "¥64.54",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068777562"
+      "description": "精选进口鳕鱼排，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288d?w=400&h=300&fit=crop",
+      "url": "https://盒马.com/product/1773069021016",
+      "category": "鳕鱼类"
     },
     {
-      "name": "油炸鳕鱼",
+      "name": "深海大虾仁",
       "platform": "盒马",
-      "price": "¥82.19",
+      "price": "¥58.69",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068778064"
+      "description": "精选深海大虾仁，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop",
+      "url": "https://盒马.com/product/1773069021516",
+      "category": "虾类"
     },
     {
-      "name": "空气炸水产品",
+      "name": "冷冻三文鱼柳",
       "platform": "盒马",
-      "price": "¥89.56",
+      "price": "¥147.37",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop",
-      "url": "https://盒马.com/product/1773068778565"
+      "description": "精选冷冻三文鱼柳，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop",
+      "url": "https://盒马.com/product/1773069022018",
+      "category": "三文鱼类"
     },
     {
-      "name": "鳕鱼预制菜",
-      "platform": "山姆",
-      "price": "¥143.78",
+      "name": "深海鱼片",
+      "platform": "盒马",
+      "price": "¥74.13",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选深海鱼片，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068779066"
+      "url": "https://盒马.com/product/1773069022519",
+      "category": "其他海鲜"
     },
     {
-      "name": "虾预制菜",
-      "platform": "山姆",
-      "price": "¥62.54",
+      "name": "冷冻海鲜",
+      "platform": "盒马",
+      "price": "¥87.22",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068779566"
-    },
-    {
-      "name": "三文鱼预制菜",
-      "platform": "山姆",
-      "price": "¥69.34",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068780067"
-    },
-    {
-      "name": "油炸虾",
-      "platform": "山姆",
-      "price": "¥134.04",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068780568"
-    },
-    {
-      "name": "油炸鳕鱼",
-      "platform": "山姆",
-      "price": "¥50.09",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068781069"
-    },
-    {
-      "name": "空气炸水产品",
-      "platform": "山姆",
-      "price": "¥54.90",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop",
-      "url": "https://山姆.com/product/1773068781570"
-    },
-    {
-      "name": "鳕鱼预制菜",
-      "platform": "叮咚",
-      "price": "¥123.57",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选冷冻海鲜，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068782070"
+      "url": "https://盒马.com/product/1773069023020",
+      "category": "其他海鲜"
     },
     {
-      "name": "虾预制菜",
-      "platform": "叮咚",
-      "price": "¥61.96",
+      "name": "即食海鲜",
+      "platform": "盒马",
+      "price": "¥63.34",
       "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068782571"
-    },
-    {
-      "name": "三文鱼预制菜",
-      "platform": "叮咚",
-      "price": "¥68.33",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068783071"
-    },
-    {
-      "name": "油炸虾",
-      "platform": "叮咚",
-      "price": "¥63.93",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068783572"
-    },
-    {
-      "name": "油炸鳕鱼",
-      "platform": "叮咚",
-      "price": "¥79.73",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
-      "imageUrl": "https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068784072"
-    },
-    {
-      "name": "空气炸水产品",
-      "platform": "叮咚",
-      "price": "¥128.82",
-      "specs": "500g/包",
-      "description": "深海捕捞，新鲜速冻，保留原汁原味",
+      "description": "精选即食海鲜，深海捕捞，新鲜速冻，保留原汁原味",
       "imageUrl": "https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop",
-      "url": "https://叮咚.com/product/1773068784574"
+      "url": "https://盒马.com/product/1773069023520",
+      "category": "其他海鲜"
+    },
+    {
+      "name": "速冻海鲜",
+      "platform": "盒马",
+      "price": "¥102.08",
+      "specs": "500g/包",
+      "description": "精选速冻海鲜，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop",
+      "url": "https://盒马.com/product/1773069024021",
+      "category": "其他海鲜"
+    },
+    {
+      "name": "冷冻鳕鱼片",
+      "platform": "山姆",
+      "price": "¥110.78",
+      "specs": "500g/包",
+      "description": "精选冷冻鳕鱼片，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop",
+      "url": "https://山姆.com/product/1773069026023",
+      "category": "鳕鱼类"
+    },
+    {
+      "name": "南美白对虾",
+      "platform": "叮咚",
+      "price": "¥80.96",
+      "specs": "500g/包",
+      "description": "精选南美白对虾，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop",
+      "url": "https://叮咚.com/product/1773069030027",
+      "category": "虾类"
+    },
+    {
+      "name": "深海鳕鱼块",
+      "platform": "叮咚",
+      "price": "¥118.25",
+      "specs": "500g/包",
+      "description": "精选深海鳕鱼块，深海捕捞，新鲜速冻，保留原汁原味",
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288d?w=400&h=300&fit=crop",
+      "url": "https://叮咚.com/product/1773069031029",
+      "category": "鳕鱼类"
     }
   ],
   "message": {
@@ -169,12 +137,12 @@
     "content": {
       "post": {
         "zh_cn": {
-          "title": "深海水产品监控日报",
+          "title": "深海水产新品监控日报",
           "content": [
             [
               {
                 "tag": "text",
-                "text": "### 🦞 深海水产品监控日报\n\n**📅 日期：**2026/3/9  **⏰ 采集时间：**23:06:25  **📊 产品总数：**18\n\n---\n\n## 📦 产品列表\n\n### 1. 鳕鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥110.47 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068776059) |\n\n---\n\n### 2. 虾预制菜\n\n![产品图片](https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥73.35 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068776561) |\n\n---\n\n### 3. 三文鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥109.30 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068777062) |\n\n---\n\n### 4. 油炸虾\n\n![产品图片](https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥125.65 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068777562) |\n\n---\n\n### 5. 油炸鳕鱼\n\n![产品图片](https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥82.19 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068778064) |\n\n---\n\n### 6. 空气炸水产品\n\n![产品图片](https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥89.56 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773068778565) |\n\n---\n\n### 7. 鳕鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥143.78 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068779066) |\n\n---\n\n### 8. 虾预制菜\n\n![产品图片](https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥62.54 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068779566) |\n\n---\n\n### 9. 三文鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥69.34 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068780067) |\n\n---\n\n### 10. 油炸虾\n\n![产品图片](https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥134.04 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068780568) |\n\n---\n\n### 11. 油炸鳕鱼\n\n![产品图片](https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥50.09 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068781069) |\n\n---\n\n### 12. 空气炸水产品\n\n![产品图片](https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥54.90 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773068781570) |\n\n---\n\n### 13. 鳕鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥123.57 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068782070) |\n\n---\n\n### 14. 虾预制菜\n\n![产品图片](https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥61.96 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068782571) |\n\n---\n\n### 15. 三文鱼预制菜\n\n![产品图片](https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥68.33 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068783071) |\n\n---\n\n### 16. 油炸虾\n\n![产品图片](https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥63.93 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068783572) |\n\n---\n\n### 17. 油炸鳕鱼\n\n![产品图片](https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥79.73 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068784072) |\n\n---\n\n### 18. 空气炸水产品\n\n![产品图片](https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥128.82 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773068784574) |\n\n---\n\n💡 *本报告由 OpenClaw 自动生成*"
+                "text": "### 🦞 深海水产新品监控日报\n\n**📅 日期：**2026/3/9  **⏰ 采集时间：**23:10:34  **📊 产品总数：**13\n\n---\n\n## 📦 其他海鲜\n\n### 1. 深海鲜鱼新品\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥102.89 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选深海鲜鱼新品，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069019513) |\n\n---\n\n### 2. 深海鱼片\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥74.13 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选深海鱼片，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069022519) |\n\n---\n\n### 3. 冷冻海鲜\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥87.22 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选冷冻海鲜，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069023020) |\n\n---\n\n### 4. 即食海鲜\n\n![产品图片](https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥63.34 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选即食海鲜，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069023520) |\n\n---\n\n### 5. 速冻海鲜\n\n![产品图片](https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥102.08 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选速冻海鲜，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069024021) |\n\n---\n\n## 📦 虾类\n\n### 1. 即食虾仁\n\n![产品图片](https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥147.87 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选即食虾仁，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069020015) |\n\n---\n\n### 2. 深海大虾仁\n\n![产品图片](https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥58.69 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选深海大虾仁，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069021516) |\n\n---\n\n### 3. 南美白对虾\n\n![产品图片](https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥80.96 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选南美白对虾，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773069030027) |\n\n---\n\n## 📦 三文鱼类\n\n### 1. 新鲜三文鱼片\n\n![产品图片](https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥62.19 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选新鲜三文鱼片，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069020516) |\n\n---\n\n### 2. 冷冻三文鱼柳\n\n![产品图片](https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥147.37 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选冷冻三文鱼柳，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069022018) |\n\n---\n\n## 📦 鳕鱼类\n\n### 1. 进口鳕鱼排\n\n![产品图片](https://images.unsplash.com/photo-1467003909585-2f8a72700288d?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 盒马 |\n| 💰 **价格** | ¥64.54 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选进口鳕鱼排，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://盒马.com/product/1773069021016) |\n\n---\n\n### 2. 冷冻鳕鱼片\n\n![产品图片](https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 山姆 |\n| 💰 **价格** | ¥110.78 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选冷冻鳕鱼片，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://山姆.com/product/1773069026023) |\n\n---\n\n### 3. 深海鳕鱼块\n\n![产品图片](https://images.unsplash.com/photo-1467003909585-2f8a72700288d?w=400&h=300&fit=crop)\n\n| 项目 | 信息 |\n|------|------|\n| 🛒 **渠道** | 叮咚 |\n| 💰 **价格** | ¥118.25 |\n| 📦 **规格** | 500g/包 |\n| 📝 **介绍** | 精选深海鳕鱼块，深海捕捞，新鲜速冻，保留原汁原味 |\n| 🔗 **链接** | [查看详情](https://叮咚.com/product/1773069031029) |\n\n---\n\n💡 *本报告由 OpenClaw 自动生成*"
               }
             ]
           ]
