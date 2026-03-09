@@ -1,1 +1,20 @@
-{}
+{
+  "c11024b0-35a7-4693-9037-871faf8067d3": {
+    "requestId": "c11024b0-35a7-4693-9037-871faf8067d3",
+    "deviceId": "bd4c066df750d4da82d134d40f423603367b982225a02bf4c41c4b98e77e8d95",
+    "publicKey": "mg6sIAGsMnnl6oR2dN4Sd11wbUtDY2GqyK1EQm3Sihk",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read"
+    ],
+    "silent": false,
+    "isRepair": false,
+    "ts": 1773063993496
+  }
+}

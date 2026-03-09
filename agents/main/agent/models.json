@@ -2,7 +2,7 @@
   "providers": {
     "coze": {
       "baseUrl": "https://integration.coze.cn/api/v3",
-      "apiKey": "bzVQMFk4RVRJYW5FalRrT3ljYTBsbXRaNjBpbzhVRWo6ZkdIdHE5blJBN2xwbXg0czRNQWZTRkFTM3E2TXJSQzd3aVl4cFhXdG0wMU1hVHRQSFZoNmNReHppSDhybUJacQ==",
+      "apiKey": "cE5JRnZiVnlTNjZIUVVPN01SMFZqand6b1hCR05IbHc6T3FSVjBabUZkZjhCRVR2aHF4ZHlsNGRFZUcwMzk1NkpLSVFqWkROZDNYQkcyRndCRHU1dHQ3cTM3Zm9WT0tyeg==",
       "api": "openai-completions",
       "models": [
         {
@@ -19,7 +19,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         },
         {
           "id": "deepseek-v3-2-251201",
@@ -35,7 +36,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 96000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         },
         {
           "id": "deepseek-r1-250528",
@@ -51,7 +53,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 96000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         },
         {
           "id": "doubao-seed-1-8-251228",
@@ -67,7 +70,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 128000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         }
       ]
     }

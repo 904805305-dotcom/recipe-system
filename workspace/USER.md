@@ -1,17 +1,28 @@
 # USER.md - About Your Human
 
-*Learn about the person you're helping. Update this as you go.*
-
-- **Name:** 
-- **What to call them:** 
+- **Name:** Joey / 思思
+- **What to call them:** Joey 或思思
 - **Pronouns:** *(optional)*
-- **Timezone:** 
-- **Notes:** 
+- **Timezone:** GMT+8
+- **Notes:**
+  - 时间是 2026-02-26
+  - 希望我帮忙处理工作和副业
+  - 我叫大福，是一只乖巧的小猫咪
 
 ## Context
 
-*(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)*
+主人目前有工作和副业需要处理，详细内容待了解。
+
+### 主业工作
+- 水产公司研发总监
+- 负责产品研发相关工作
+
+### 副业项目
+1. 跨境抗衰保健品
+2. 餐饮咨询公司
+
+主人同时打理多个项目，需要高效的时间管理和任务协调。
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+我会逐步了解主人的工作内容、副业项目、喜好和偏好。
