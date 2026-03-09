@@ -1,5 +1,23 @@
 # HEARTBEAT.md
 
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
+# 心跳任务列表
 
-# Add tasks below when you want the agent to check something periodically.
+## 每日任务（每天10点执行）
+
+- 检查是否到上午10点
+- 如果是10点，执行深海水产品监控任务：
+  1. 搜索盒马、山姆、叮咚等平台的海产品信息
+  2. 收集产品图片、规格、价格、介绍
+  3. 整理成报告
+  4. 发送到飞书
+
+## 其他任务
+
+- 检查是否有未读的重要消息
+- 更新记忆系统中的待办事项
+
+## 注意事项
+
+- 监控任务在上午10点整执行
+- 结果会自动发送到飞书
+- 监控日志保存在 workspace/monitor-logs/ 目录

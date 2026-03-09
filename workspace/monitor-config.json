@@ -1,0 +1,23 @@
+{
+  "name": "深海水产品监控",
+  "description": "每天10点监控盒马、山姆、叮咚等平台的海产品信息",
+  "schedule": "0 10 * * *",
+  "enabled": true,
+  "platforms": [
+    "盒马",
+    "山姆",
+    "叮咚"
+  ],
+  "products": [
+    "鳕鱼预制菜",
+    "虾预制菜",
+    "三文鱼预制菜",
+    "油炸虾",
+    "油炸鳕鱼",
+    "空气炸水产品"
+  ],
+  "feishu": {
+    "enabled": true,
+    "sendToUser": "all"
+  }
+}

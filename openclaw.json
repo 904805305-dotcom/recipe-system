@@ -123,10 +123,10 @@
   "tools": {
     "web": {
       "search": {
-        "enabled": false
+        "enabled": true
       },
       "fetch": {
-        "enabled": false
+        "enabled": true
       }
     }
   },
