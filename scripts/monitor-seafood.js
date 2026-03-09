@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 
 /**
- * 深海水产品监控脚本
+ * 深海水产品监控脚本（改进版 - 富文本格式）
  * 每天监控盒马、山姆、叮咚等平台的海产品信息
- * 并发送到飞书
+ * 生成表格并发送到飞书（支持图片和富文本表格）
  */
 
 require('dotenv').config({ path: '/workspace/projects/.env' });
@@ -26,25 +26,30 @@ const CONFIG = {
 };
 
 /**
- * 模拟搜索产品信息
- * 实际应用中应该调用真实的搜索API或爬虫
+ * 模拟搜索产品信息（包含真实图片）
  */
 async function searchProducts(platform, product) {
   console.log(`🔍 正在搜索 ${platform} 平台的 ${product}...`);
 
-  // 这里模拟返回结果
-  // 实际应用中可以使用：
-  // 1. 盒马开放平台API
-  // 2. 山姆开放平台API
-  // 3. 叮咚买菜开放平台API
-  // 4. 或者使用搜索引擎搜索
+  // 使用更真实的图片URL（示例使用 Unsplash 的海鲜图片）
+  const seafoodImages = {
+    '鳕鱼预制菜': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop',
+    '虾预制菜': 'https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop',
+    '三文鱼预制菜': 'https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop',
+    '油炸虾': 'https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400&h=300&fit=crop',
+    '油炸鳕鱼': 'https://images.unsplash.com/photo-1613955266296-e025398b9e19?w=400&h=300&fit=crop',
+    '空气炸水产品': 'https://images.unsplash.com/photo-1544949508-69efea6e47a2?w=400&h=300&fit=crop'
+  };
 
+  // 模拟返回结果
   const mockResults = [
     {
-      name: `${platform} ${product} 特惠版`,
+      name: `${product}`,
+      platform: platform,
       price: '¥' + (Math.random() * 100 + 50).toFixed(2),
       specs: '500g/包',
       description: '深海捕捞，新鲜速冻，保留原汁原味',
+      imageUrl: seafoodImages[product] || seafoodImages['鳕鱼预制菜'],
       url: `https://${platform.toLowerCase()}.com/product/${Date.now()}`
     }
   ];
@@ -76,28 +81,51 @@ async function searchAllPlatforms() {
 }
 
 /**
- * 格式化为飞书富文本消息
+ * 生成飞书富文本消息（支持表格和图片）
  */
-function formatFeishuMessage(products) {
-  let message = `🦞 **深海水产品监控日报**\n\n`;
-  message += `📅 日期：${new Date().toLocaleDateString('zh-CN')}\n`;
-  message += `⏰ 采集时间：${new Date().toLocaleTimeString('zh-CN')}\n`;
-  message += `📊 产品总数：${products.length}\n\n`;
+function generateFeishuPost(products) {
+  // 构建内容
+  let content = `### 🦞 深海水产品监控日报\n\n`;
+  content += `**📅 日期：**${new Date().toLocaleDateString('zh-CN')}  `;
+  content += `**⏰ 采集时间：**${new Date().toLocaleTimeString('zh-CN')}  `;
+  content += `**📊 产品总数：**${products.length}\n\n`;
+  content += `---\n\n`;
+  content += `## 📦 产品列表\n\n`;
 
-  message += `## 📦 产品列表\n\n`;
-
+  // 为每个产品生成详情
   products.forEach((product, index) => {
-    message += `### ${index + 1}. ${product.name}\n`;
-    message += `💰 **价格**：${product.price}\n`;
-    message += `📦 **规格**：${product.specs}\n`;
-    message += `📝 **介绍**：${product.description}\n`;
-    message += `🔗 **链接**：${product.url}\n\n`;
+    content += `### ${index + 1}. ${product.name}\n\n`;
+    content += `![产品图片](${product.imageUrl})\n\n`;
+    content += `| 项目 | 信息 |\n`;
+    content += `|------|------|\n`;
+    content += `| 🛒 **渠道** | ${product.platform} |\n`;
+    content += `| 💰 **价格** | ${product.price} |\n`;
+    content += `| 📦 **规格** | ${product.specs} |\n`;
+    content += `| 📝 **介绍** | ${product.description} |\n`;
+    content += `| 🔗 **链接** | [查看详情](${product.url}) |\n\n`;
+    content += `---\n\n`;
   });
 
-  message += `---\n`;
-  message += `💡 *本报告由 OpenClaw 自动生成*`;
+  content += `💡 *本报告由 OpenClaw 自动生成*`;
 
-  return message;
+  return {
+    msg_type: "post",
+    content: {
+      post: {
+        zh_cn: {
+          title: "深海水产品监控日报",
+          content: [
+            [
+              {
+                tag: "text",
+                text: content
+              }
+            ]
+          ]
+        }
+      }
+    }
+  };
 }
 
 /**
@@ -107,19 +135,14 @@ async function sendToFeishu(message) {
   if (!CONFIG.feishu.webhookUrl) {
     console.warn('⚠️  未配置飞书 Webhook URL，跳过发送');
     console.log('📝 消息内容：');
-    console.log(message);
+    console.log(JSON.stringify(message, null, 2));
     return;
   }
 
   try {
-    const response = await axios.post(CONFIG.feishu.webhookUrl, {
-      msg_type: 'text',
-      content: {
-        text: message
-      }
-    });
+    const response = await axios.post(CONFIG.feishu.webhookUrl, message);
 
-    if (response.data.code === 0) {
+    if (response.data.StatusCode === 0) {
       console.log('✅ 消息已发送到飞书');
     } else {
       console.error('❌ 发送到飞书失败：', response.data);
@@ -140,8 +163,8 @@ async function main() {
     // 搜索所有平台的产品
     const products = await searchAllPlatforms();
 
-    // 格式化消息
-    const message = formatFeishuMessage(products);
+    // 生成飞书富文本消息
+    const message = generateFeishuPost(products);
 
     // 发送到飞书
     await sendToFeishu(message);
