@@ -1,24 +1,36 @@
 {
   "agent:main:main": {
-    "sessionId": "4668e87a-121f-408d-9897-a73a23bcfc0c",
-    "updatedAt": 1773069602499,
+    "sessionId": "418ef088-f1e0-428d-89bb-288021883933",
+    "updatedAt": 1773151526100,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
     "deliveryContext": {
-      "channel": "webchat"
+      "to": "heartbeat"
     },
-    "lastChannel": "webchat",
     "origin": {
-      "provider": "webchat",
-      "surface": "webchat",
-      "chatType": "direct"
+      "label": "heartbeat",
+      "provider": "heartbeat",
+      "from": "heartbeat",
+      "to": "heartbeat"
     },
-    "sessionFile": "/workspace/projects/agents/main/sessions/4668e87a-121f-408d-9897-a73a23bcfc0c.jsonl",
+    "sessionFile": "/workspace/projects/agents/main/sessions/418ef088-f1e0-428d-89bb-288021883933.jsonl",
     "compactionCount": 0,
     "skillsSnapshot": {
-      "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>healthcheck</name>\n    <description>Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).</description>\n    <location>/usr/lib/node_modules/openclaw/skills/healthcheck/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts via wttr.in or Open-Meteo. Use when: user asks about weather, temperature, or forecasts for any location. NOT for: historical weather data, severe weather alerts, or detailed meteorological analysis. No API key needed.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/weather/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-image-gen</name>\n    <description>Generate high-quality images (2K/4K) via coze-coding-dev-sdk. Returns image URLs directly without downloading.</description>\n    <location>/workspace/projects/workspace/skills/coze-image-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-voice-gen</name>\n    <description>Text-to-Speech (TTS) and Speech-to-Text (ASR) using coze-coding-dev-sdk. Returns results directly to stdout.</description>\n    <location>/workspace/projects/workspace/skills/coze-voice-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-web-search</name>\n    <description>Search the web using coze-coding-dev-sdk. Supports web search, image search, AI summaries, time filters, and site restrictions.</description>\n    <location>/workspace/projects/workspace/skills/coze-web-search/SKILL.md</location>\n  </skill>\n</available_skills>",
+      "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>feishu-doc</name>\n    <description>Feishu document read/write operations. Activate when user mentions Feishu docs, cloud docs, or docx links.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-doc/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-drive</name>\n    <description>Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-drive/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-perm</name>\n    <description>Feishu permission management for documents and files. Activate when user mentions sharing, permissions, collaborators.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-perm/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-wiki</name>\n    <description>Feishu knowledge base navigation. Activate when user mentions knowledge base, wiki, or wiki links.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-wiki/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>healthcheck</name>\n    <description>Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).</description>\n    <location>/usr/lib/node_modules/openclaw/skills/healthcheck/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts via wttr.in or Open-Meteo. Use when: user asks about weather, temperature, or forecasts for any location. NOT for: historical weather data, severe weather alerts, or detailed meteorological analysis. No API key needed.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/weather/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-image-gen</name>\n    <description>Generate high-quality images (2K/4K) via coze-coding-dev-sdk. Returns image URLs directly without downloading.</description>\n    <location>/workspace/projects/workspace/skills/coze-image-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-voice-gen</name>\n    <description>Text-to-Speech (TTS) and Speech-to-Text (ASR) using coze-coding-dev-sdk. Returns results directly to stdout.</description>\n    <location>/workspace/projects/workspace/skills/coze-voice-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-web-search</name>\n    <description>Search the web using coze-coding-dev-sdk. Supports web search, image search, AI summaries, time filters, and site restrictions.</description>\n    <location>/workspace/projects/workspace/skills/coze-web-search/SKILL.md</location>\n  </skill>\n</available_skills>",
       "skills": [
+        {
+          "name": "feishu-doc"
+        },
+        {
+          "name": "feishu-drive"
+        },
+        {
+          "name": "feishu-perm"
+        },
+        {
+          "name": "feishu-wiki"
+        },
         {
           "name": "healthcheck"
         },
@@ -43,6 +55,38 @@
         }
       ],
       "resolvedSkills": [
+        {
+          "name": "feishu-doc",
+          "description": "Feishu document read/write operations. Activate when user mentions Feishu docs, cloud docs, or docx links.\n",
+          "filePath": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-doc/SKILL.md",
+          "baseDir": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-doc",
+          "source": "openclaw-extra",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "feishu-drive",
+          "description": "Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.\n",
+          "filePath": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-drive/SKILL.md",
+          "baseDir": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-drive",
+          "source": "openclaw-extra",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "feishu-perm",
+          "description": "Feishu permission management for documents and files. Activate when user mentions sharing, permissions, collaborators.\n",
+          "filePath": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-perm/SKILL.md",
+          "baseDir": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-perm",
+          "source": "openclaw-extra",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "feishu-wiki",
+          "description": "Feishu knowledge base navigation. Activate when user mentions knowledge base, wiki, or wiki links.\n",
+          "filePath": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-wiki/SKILL.md",
+          "baseDir": "/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-wiki",
+          "source": "openclaw-extra",
+          "disableModelInvocation": false
+        },
         {
           "name": "healthcheck",
           "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
@@ -98,22 +142,29 @@
     "model": "glm-4-7-251222",
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1773069585067,
-      "sessionId": "4668e87a-121f-408d-9897-a73a23bcfc0c",
+      "generatedAt": 1773151501598,
+      "sessionId": "418ef088-f1e0-428d-89bb-288021883933",
       "sessionKey": "agent:main:main",
       "provider": "coze",
       "model": "glm-4-7-251222",
       "workspaceDir": "/workspace/projects/workspace",
       "bootstrapMaxChars": 20000,
       "bootstrapTotalMaxChars": 150000,
+      "bootstrapTruncation": {
+        "warningMode": "once",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
       "sandbox": {
         "mode": "off",
         "sandboxed": false
       },
       "systemPrompt": {
-        "chars": 28825,
+        "chars": 30152,
         "projectContextChars": 15155,
-        "nonProjectContextChars": 13670
+        "nonProjectContextChars": 14997
       },
       "injectedWorkspaceFiles": [
         {
@@ -182,8 +233,24 @@
         }
       ],
       "skills": {
-        "promptChars": 2411,
+        "promptChars": 3567,
         "entries": [
+          {
+            "name": "feishu-doc",
+            "blockChars": 286
+          },
+          {
+            "name": "feishu-drive",
+            "blockChars": 278
+          },
+          {
+            "name": "feishu-perm",
+            "blockChars": 300
+          },
+          {
+            "name": "feishu-wiki",
+            "blockChars": 280
+          },
           {
             "name": "healthcheck",
             "blockChars": 482
@@ -212,7 +279,7 @@
       },
       "tools": {
         "listChars": 3402,
-        "schemaChars": 24678,
+        "schemaChars": 25598,
         "entries": [
           {
             "name": "read",
@@ -258,15 +325,15 @@
           },
           {
             "name": "nodes",
-            "summaryChars": 115,
-            "schemaChars": 1758,
-            "propertiesCount": 36
+            "summaryChars": 122,
+            "schemaChars": 1800,
+            "propertiesCount": 37
           },
           {
             "name": "message",
             "summaryChars": 89,
-            "schemaChars": 4210,
-            "propertiesCount": 86
+            "schemaChars": 4872,
+            "propertiesCount": 91
           },
           {
             "name": "tts",
@@ -300,9 +367,9 @@
           },
           {
             "name": "sessions_spawn",
-            "summaryChars": 134,
-            "schemaChars": 895,
-            "propertiesCount": 15
+            "summaryChars": 198,
+            "schemaChars": 922,
+            "propertiesCount": 16
           },
           {
             "name": "subagents",
@@ -319,8 +386,8 @@
           {
             "name": "web_search",
             "summaryChars": 175,
-            "schemaChars": 895,
-            "propertiesCount": 6
+            "schemaChars": 1084,
+            "propertiesCount": 9
           },
           {
             "name": "web_fetch",
@@ -421,12 +488,13 @@
         ]
       }
     },
-    "contextTokens": 200000,
-    "inputTokens": 8144,
-    "outputTokens": 139,
-    "cacheRead": 10999,
+    "cacheRead": 58357,
     "cacheWrite": 0,
-    "totalTokens": 19143,
-    "totalTokensFresh": true
+    "totalTokensFresh": true,
+    "lastTo": "heartbeat",
+    "contextTokens": 200000,
+    "inputTokens": 46107,
+    "outputTokens": 886,
+    "totalTokens": 58531
   }
 }
