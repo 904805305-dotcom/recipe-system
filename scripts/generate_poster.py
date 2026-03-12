@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-生成分享海报
+生成分享海报（使用公网地址）
 包含二维码、标题和Slogan
 """
 
@@ -10,6 +10,7 @@ import os
 # 配置
 QR_CODE_PATH = "/workspace/projects/public/qr-code.png"
 OUTPUT_FILE = "/workspace/projects/public/share-poster.png"
+PUBLIC_URL = "https://a70aa776-09e0-42e7-8eae-3e22c8fe5988.dev.coze.site"
 
 # 创建海报
 poster_width = 600
@@ -69,6 +70,15 @@ subtitle_y = title_y + 70
 
 draw.text((subtitle_x, subtitle_y), subtitle, fill=(200, 200, 255), font=None)
 
+# 添加URL提示
+url_text = "公网可访问地址"
+url_bbox = draw.textbbox((0, 0), url_text, font=None)
+url_width = url_bbox[2] - url_bbox[0]
+url_x = (poster_width - url_width) // 2
+url_y = subtitle_y + 50
+
+draw.text((url_x, url_y), url_text, fill=(150, 255, 150), font=None)
+
 # 添加Slogan
 slogan = "样品样品，都是优品"
 slogan_font_size = 36
@@ -88,7 +98,7 @@ draw.rectangle(
 draw.text((slogan_x, slogan_y), slogan, fill=(255, 200, 0), font=None)
 
 # 添加提示文字
-hint = "扫码快速访问"
+hint = "扫码快速访问（微信可访问）"
 hint_bbox = draw.textbbox((0, 0), hint, font=None)
 hint_width = hint_bbox[2] - hint_bbox[0]
 hint_x = (poster_width - hint_width) // 2
@@ -110,4 +120,5 @@ poster.save(OUTPUT_FILE, 'PNG')
 
 print(f"✅ 分享海报已生成：{OUTPUT_FILE}")
 print(f"📐 尺寸：{poster_width}x{poster_height}")
-print(f"📱 可以分享给团队成员扫描访问")
+print(f"🔗 访问地址：{PUBLIC_URL}")
+print(f"📱 微信可以正常访问！")
