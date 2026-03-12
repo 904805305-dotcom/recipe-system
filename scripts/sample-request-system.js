@@ -286,7 +286,7 @@ app.get('/api/stats', async (req, res) => {
 });
 
 // 启动服务器
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 样品需求管理系统已启动`);
   console.log(`📝 填写页面: http://localhost:${PORT}`);
   console.log(`🔧 管理页面: http://localhost:${PORT}/admin`);
