@@ -155,9 +155,24 @@ const feishuNotifier = new FeishuNotifier(CONFIG.FEISHU_WEBHOOK_URL);
 
 // API 路由
 
-// 首页
+// 首页 - 入口页面
 app.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/index.html'));
+});
+
+// 移动版页面
+app.get('/mobile', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/mobile.html'));
+});
+
+// PC版填写页面
+app.get('/form', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/sample-request.html'));
+});
+
+// 服务测试页面
+app.get('/test', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/test.html'));
 });
 
 // 管理页面

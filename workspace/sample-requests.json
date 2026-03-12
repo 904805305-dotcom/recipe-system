@@ -8,5 +8,25 @@
     "productType": "鳕鱼",
     "quantity": "500g",
     "priority": "high"
+  },
+  {
+    "id": 1773322277679,
+    "status": "pending",
+    "createdAt": "2026-03-12T13:31:17.679Z",
+    "salesName": "微信测试用户",
+    "description": "这是通过微信提交的测试需求",
+    "productType": "三文鱼",
+    "quantity": "1kg",
+    "priority": "normal"
+  },
+  {
+    "id": 1773322283259,
+    "status": "pending",
+    "createdAt": "2026-03-12T13:31:23.259Z",
+    "salesName": "微信测试用户",
+    "description": "这是通过微信提交的测试需求",
+    "productType": "三文鱼",
+    "quantity": "1kg",
+    "priority": "normal"
   }
 ]
