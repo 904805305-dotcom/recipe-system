@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>样品需求提报系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        label.required::after {
+            content: " *";
+            color: #ff4444;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .priority-options {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .priority-option {
+            flex: 1;
+            min-width: 100px;
+        }
+
+        .priority-option input[type="radio"] {
+            display: none;
+        }
+
+        .priority-option label {
+            padding: 10px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 0;
+        }
+
+        .priority-option input[type="radio"]:checked + label {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .priority-option input[type="radio"]:checked + label.high {
+            background: #ff4444;
+            border-color: #ff4444;
+        }
+
+        .priority-option input[type="radio"]:checked + label.normal {
+            background: #ff9800;
+            border-color: #ff9800;
+        }
+
+        .priority-option input[type="radio"]:checked + label.low {
+            background: #4caf50;
+            border-color: #4caf50;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .message {
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 14px;
+            display: none;
+        }
+
+        .message.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .message.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #999;
+            font-size: 12px;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .loading::after {
+            content: "提交中...";
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .priority-options {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📦 样品需求提报</h1>
+        <p class="subtitle">请填写您的样品需求，研发部门将第一时间处理</p>
+
+        <form id="requestForm">
+            <div class="form-group">
+                <label for="salesName" class="required">销售人员姓名</label>
+                <input type="text" id="salesName" name="salesName" required placeholder="请输入您的姓名">
+            </div>
+
+            <div class="form-group">
+                <label for="description" class="required">需求描述</label>
+                <textarea id="description" name="description" required placeholder="请详细描述您的样品需求，包括产品名称、规格、用途等"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="productType">产品类型</label>
+                <input type="text" id="productType" name="productType" placeholder="例如：鳕鱼、三文鱼、虾类等">
+            </div>
+
+            <div class="form-group">
+                <label for="quantity">数量</label>
+                <input type="number" id="quantity" name="quantity" placeholder="请输入需要的样品数量">
+            </div>
+
+            <div class="form-group">
+                <label>优先级</label>
+                <div class="priority-options">
+                    <div class="priority-option">
+                        <input type="radio" id="priority-high" name="priority" value="high">
+                        <label for="priority-high" class="high">🔴 高优先级</label>
+                    </div>
+                    <div class="priority-option">
+                        <input type="radio" id="priority-normal" name="priority" value="normal" checked>
+                        <label for="priority-normal" class="normal">🟡 普通</label>
+                    </div>
+                    <div class="priority-option">
+                        <input type="radio" id="priority-low" name="priority" value="low">
+                        <label for="priority-low" class="low">🟢 低优先级</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="deadline">期望交付日期</label>
+                <input type="date" id="deadline" name="deadline">
+            </div>
+
+            <button type="submit" id="submitBtn">提交需求</button>
+        </form>
+
+        <div class="loading" id="loading"></div>
+        <div class="message" id="message"></div>
+
+        <div class="footer">
+            <a href="/admin">管理后台</a>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('requestForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const messageDiv = document.getElementById('message');
+        const loadingDiv = document.getElementById('loading');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // 显示加载状态
+            submitBtn.disabled = true;
+            loadingDiv.style.display = 'block';
+            messageDiv.style.display = 'none';
+
+            try {
+                const formData = new FormData(form);
+                const data = Object.fromEntries(formData.entries());
+
+                const response = await fetch('/api/requests', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    showMessage('✅ 提交成功！研发部门已收到您的需求', 'success');
+                    form.reset();
+                } else {
+                    showMessage('❌ 提交失败：' + result.error, 'error');
+                }
+            } catch (error) {
+                console.error('提交失败:', error);
+                showMessage('❌ 提交失败，请稍后重试', 'error');
+            } finally {
+                submitBtn.disabled = false;
+                loadingDiv.style.display = 'none';
+            }
+        });
+
+        function showMessage(text, type) {
+            messageDiv.textContent = text;
+            messageDiv.className = 'message ' + type;
+            messageDiv.style.display = 'block';
+
+            // 5秒后自动隐藏成功消息
+            if (type === 'success') {
+                setTimeout(() => {
+                    messageDiv.style.display = 'none';
+                }, 5000);
+            }
+        }
+
+        // 设置默认交付日期为7天后
+        const deadlineInput = document.getElementById('deadline');
+        const defaultDeadline = new Date();
+        defaultDeadline.setDate(defaultDeadline.getDate() + 7);
+        deadlineInput.value = defaultDeadline.toISOString().split('T')[0];
+    </script>
+</body>
+</html>

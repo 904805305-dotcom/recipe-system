@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1773321734228,
+    "status": "pending",
+    "createdAt": "2026-03-12T13:22:14.228Z",
+    "salesName": "测试用户",
+    "description": "这是一个测试需求，用于验证系统功能",
+    "productType": "鳕鱼",
+    "quantity": "500g",
+    "priority": "high"
+  }
+]
