@@ -175,6 +175,11 @@ app.get('/test', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/test.html'));
 });
 
+// 智能助手页面
+app.get('/bot', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/bot.html'));
+});
+
 // 管理页面
 app.get('/admin', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/admin.html'));
