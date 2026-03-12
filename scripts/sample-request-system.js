@@ -180,6 +180,11 @@ app.get('/bot', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/bot.html'));
 });
 
+// 网络测试页面
+app.get('/network-test', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/network-test.html'));
+});
+
 // 管理页面
 app.get('/admin', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/admin.html'));
