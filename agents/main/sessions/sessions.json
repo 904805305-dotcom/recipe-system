@@ -1,7 +1,7 @@
 {
   "agent:main:main": {
     "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
-    "updatedAt": 1773724257746,
+    "updatedAt": 1773727683208,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
@@ -145,7 +145,7 @@
     "model": "glm-4-7-251222",
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1773724235378,
+      "generatedAt": 1773727676634,
       "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
       "sessionKey": "agent:main:main",
       "provider": "coze",
@@ -491,13 +491,13 @@
         ]
       }
     },
-    "cacheRead": 38400,
+    "cacheRead": 11328,
     "cacheWrite": 0,
     "totalTokensFresh": true,
     "contextTokens": 200000,
-    "inputTokens": 33321,
-    "outputTokens": 855,
-    "totalTokens": 39133,
+    "inputTokens": 26779,
+    "outputTokens": 378,
+    "totalTokens": 38107,
     "lastChannel": "webchat",
     "lastTo": "heartbeat"
   }
