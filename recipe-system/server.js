@@ -391,10 +391,10 @@ function getIngredientName(ingredientId) {
 async function startServer() {
     await initDatabase();
 
-    app.listen(PORT, () => {
+    app.listen(PORT, '0.0.0.0', () => {
         console.log(`🚀 配方管理系统已启动`);
-        console.log(`📝 系统地址: http://localhost:${PORT}`);
-        console.log(`🔧 管理界面: http://localhost:${PORT}/index.html`);
+        console.log(`📝 系统地址: http://9.128.213.66:${PORT}/index.html`);
+        console.log(`📝 本地访问: http://localhost:${PORT}/index.html`);
         console.log(`🐟 已内置示例原料数据`);
     });
 }

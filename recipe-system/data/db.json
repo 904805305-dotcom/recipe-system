@@ -46,6 +46,130 @@
       "created_by": "admin",
       "created_at": "2026-03-17T02:56:16.229Z",
       "updated_at": "2026-03-17T02:56:16.229Z"
+    },
+    {
+      "id": 1773718120561,
+      "name": "香辣炸鱼片",
+      "category": "调理腌制",
+      "subcategory": "鱼片",
+      "version": "v1.0.0",
+      "status": "已发布",
+      "notes": "适合连锁餐饮，口感鲜嫩",
+      "tags": [
+        "畅销",
+        "高毛利"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": 1,
+          "amount": 800,
+          "unit": "g",
+          "cost": 12.4
+        },
+        {
+          "ingredient_id": 3,
+          "amount": 20,
+          "unit": "g",
+          "cost": 0.002
+        },
+        {
+          "ingredient_id": 4,
+          "amount": 30,
+          "unit": "ml",
+          "cost": 0.015
+        },
+        {
+          "ingredient_id": 5,
+          "amount": 2,
+          "unit": "个",
+          "cost": 0.02
+        }
+      ],
+      "process": [
+        {
+          "action": "腌制",
+          "description": "鱼片加入调料腌制",
+          "time_min": 30,
+          "temperature": 4
+        },
+        {
+          "action": "裹粉",
+          "description": "均匀裹上面粉",
+          "time_min": 5,
+          "temperature": 20
+        },
+        {
+          "action": "油炸",
+          "description": "油炸至金黄",
+          "time_min": 3,
+          "temperature": 180
+        }
+      ],
+      "created_by": "admin",
+      "created_at": "2026-03-17T03:28:40.561Z",
+      "updated_at": "2026-03-17T03:28:40.561Z"
+    },
+    {
+      "id": 1773718126722,
+      "name": "裹粉炸鱼排",
+      "category": "裹粉",
+      "subcategory": "鱼排",
+      "version": "v1.0.0",
+      "status": "已发布",
+      "notes": "外酥里嫩，适合快餐",
+      "tags": [
+        "爆款",
+        "高利润"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": 1,
+          "amount": 600,
+          "unit": "g",
+          "cost": 9.3
+        },
+        {
+          "ingredient_id": 6,
+          "amount": 150,
+          "unit": "g",
+          "cost": 0.45
+        },
+        {
+          "ingredient_id": 2,
+          "amount": 80,
+          "unit": "g",
+          "cost": 0.184
+        },
+        {
+          "ingredient_id": 3,
+          "amount": 15,
+          "unit": "g",
+          "cost": 0.0015
+        }
+      ],
+      "process": [
+        {
+          "action": "调制裹粉",
+          "description": "准备裹粉混合物",
+          "time_min": 5,
+          "temperature": 20
+        },
+        {
+          "action": "裹粉",
+          "description": "鱼排裹粉均匀",
+          "time_min": 3,
+          "temperature": 20
+        },
+        {
+          "action": "油炸",
+          "description": "油炸至外酥里嫩",
+          "time_min": 4,
+          "temperature": 175
+        }
+      ],
+      "created_by": "admin",
+      "created_at": "2026-03-17T03:28:46.722Z",
+      "updated_at": "2026-03-17T03:28:46.722Z"
     }
   ],
   "ingredients": [
@@ -130,6 +254,22 @@
       "changes": "创建配方",
       "changed_by": "admin",
       "changed_at": "2026-03-17T02:56:16.229Z"
+    },
+    {
+      "id": 1773718120561,
+      "recipe_id": 1773718120561,
+      "version": "v1.0.0",
+      "changes": "创建配方",
+      "changed_by": "admin",
+      "changed_at": "2026-03-17T03:28:40.561Z"
+    },
+    {
+      "id": 1773718126722,
+      "recipe_id": 1773718126722,
+      "version": "v1.0.0",
+      "changes": "创建配方",
+      "changed_by": "admin",
+      "changed_at": "2026-03-17T03:28:46.722Z"
     }
   ]
 }

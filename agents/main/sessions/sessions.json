@@ -1,18 +1,20 @@
 {
   "agent:main:main": {
     "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
-    "updatedAt": 1773714517473,
+    "updatedAt": 1773718135058,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
     "deliveryContext": {
-      "to": "heartbeat"
+      "channel": "webchat"
     },
     "origin": {
       "label": "heartbeat",
-      "provider": "heartbeat",
+      "provider": "webchat",
       "from": "heartbeat",
-      "to": "heartbeat"
+      "to": "heartbeat",
+      "surface": "webchat",
+      "chatType": "direct"
     },
     "sessionFile": "/workspace/projects/agents/main/sessions/30a83362-037a-43ae-a12c-799ae1d06053.jsonl",
     "compactionCount": 0,
@@ -142,7 +144,7 @@
     "model": "glm-4-7-251222",
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1773714511489,
+      "generatedAt": 1773718103157,
       "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
       "sessionKey": "agent:main:main",
       "provider": "coze",
@@ -162,9 +164,9 @@
         "sandboxed": false
       },
       "systemPrompt": {
-        "chars": 31208,
+        "chars": 32386,
         "projectContextChars": 15155,
-        "nonProjectContextChars": 16053
+        "nonProjectContextChars": 17231
       },
       "injectedWorkspaceFiles": [
         {
@@ -278,8 +280,8 @@
         ]
       },
       "tools": {
-        "listChars": 3458,
-        "schemaChars": 24115,
+        "listChars": 3918,
+        "schemaChars": 27090,
         "entries": [
           {
             "name": "read",
@@ -313,7 +315,7 @@
           },
           {
             "name": "browser",
-            "summaryChars": 1251,
+            "summaryChars": 1683,
             "schemaChars": 2799,
             "propertiesCount": 48
           },
@@ -324,9 +326,21 @@
             "propertiesCount": 18
           },
           {
+            "name": "nodes",
+            "summaryChars": 122,
+            "schemaChars": 1800,
+            "propertiesCount": 37
+          },
+          {
+            "name": "cron",
+            "summaryChars": 2689,
+            "schemaChars": 690,
+            "propertiesCount": 13
+          },
+          {
             "name": "message",
             "summaryChars": 89,
-            "schemaChars": 4872,
+            "schemaChars": 4860,
             "propertiesCount": 91
           },
           {
@@ -334,6 +348,12 @@
             "summaryChars": 152,
             "schemaChars": 223,
             "propertiesCount": 2
+          },
+          {
+            "name": "gateway",
+            "summaryChars": 464,
+            "schemaChars": 497,
+            "propertiesCount": 12
           },
           {
             "name": "agents_list",
@@ -488,13 +508,13 @@
         ]
       }
     },
-    "cacheRead": 17728,
+    "cacheRead": 13312,
     "cacheWrite": 0,
     "totalTokensFresh": true,
-    "lastTo": "heartbeat",
     "contextTokens": 200000,
-    "inputTokens": 40645,
-    "outputTokens": 305,
-    "totalTokens": 38181
+    "inputTokens": 26619,
+    "outputTokens": 429,
+    "totalTokens": 39931,
+    "lastChannel": "webchat"
   }
 }
