@@ -1,7 +1,7 @@
 {
   "agent:main:main": {
-    "sessionId": "b1545aff-3411-42e1-8389-fe98a0ac1c57",
-    "updatedAt": 1773320001156,
+    "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
+    "updatedAt": 1773714517473,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
@@ -14,7 +14,7 @@
       "from": "heartbeat",
       "to": "heartbeat"
     },
-    "sessionFile": "/workspace/projects/agents/main/sessions/b1545aff-3411-42e1-8389-fe98a0ac1c57.jsonl",
+    "sessionFile": "/workspace/projects/agents/main/sessions/30a83362-037a-43ae-a12c-799ae1d06053.jsonl",
     "compactionCount": 0,
     "skillsSnapshot": {
       "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>feishu-doc</name>\n    <description>Feishu document read/write operations. Activate when user mentions Feishu docs, cloud docs, or docx links.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-doc/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-drive</name>\n    <description>Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-drive/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-perm</name>\n    <description>Feishu permission management for documents and files. Activate when user mentions sharing, permissions, collaborators.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-perm/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>feishu-wiki</name>\n    <description>Feishu knowledge base navigation. Activate when user mentions knowledge base, wiki, or wiki links.\n</description>\n    <location>/usr/lib/node_modules/openclaw/extensions/feishu/skills/feishu-wiki/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>healthcheck</name>\n    <description>Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).</description>\n    <location>/usr/lib/node_modules/openclaw/skills/healthcheck/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create, edit, improve, or audit AgentSkills. Use when creating a new skill from scratch or when asked to improve, review, audit, tidy up, or clean up an existing skill or SKILL.md file. Also use when editing or restructuring a skill directory (moving files to references/ or scripts/, removing stale content, validating against the AgentSkills spec). Triggers on phrases like &quot;create a skill&quot;, &quot;author a skill&quot;, &quot;tidy up a skill&quot;, &quot;improve this skill&quot;, &quot;review the skill&quot;, &quot;clean up the skill&quot;, &quot;audit the skill&quot;.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts via wttr.in or Open-Meteo. Use when: user asks about weather, temperature, or forecasts for any location. NOT for: historical weather data, severe weather alerts, or detailed meteorological analysis. No API key needed.</description>\n    <location>/usr/lib/node_modules/openclaw/skills/weather/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-image-gen</name>\n    <description>Generate high-quality images (2K/4K) via coze-coding-dev-sdk. Returns image URLs directly without downloading.</description>\n    <location>/workspace/projects/workspace/skills/coze-image-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-voice-gen</name>\n    <description>Text-to-Speech (TTS) and Speech-to-Text (ASR) using coze-coding-dev-sdk. Returns results directly to stdout.</description>\n    <location>/workspace/projects/workspace/skills/coze-voice-gen/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>coze-web-search</name>\n    <description>Search the web using coze-coding-dev-sdk. Supports web search, image search, AI summaries, time filters, and site restrictions.</description>\n    <location>/workspace/projects/workspace/skills/coze-web-search/SKILL.md</location>\n  </skill>\n</available_skills>",
@@ -142,8 +142,8 @@
     "model": "glm-4-7-251222",
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1773319990798,
-      "sessionId": "b1545aff-3411-42e1-8389-fe98a0ac1c57",
+      "generatedAt": 1773714511489,
+      "sessionId": "30a83362-037a-43ae-a12c-799ae1d06053",
       "sessionKey": "agent:main:main",
       "provider": "coze",
       "model": "glm-4-7-251222",
@@ -162,9 +162,9 @@
         "sandboxed": false
       },
       "systemPrompt": {
-        "chars": 30615,
+        "chars": 31208,
         "projectContextChars": 15155,
-        "nonProjectContextChars": 15460
+        "nonProjectContextChars": 16053
       },
       "injectedWorkspaceFiles": [
         {
@@ -278,8 +278,8 @@
         ]
       },
       "tools": {
-        "listChars": 3402,
-        "schemaChars": 25598,
+        "listChars": 3458,
+        "schemaChars": 24115,
         "entries": [
           {
             "name": "read",
@@ -324,12 +324,6 @@
             "propertiesCount": 18
           },
           {
-            "name": "nodes",
-            "summaryChars": 122,
-            "schemaChars": 1800,
-            "propertiesCount": 37
-          },
-          {
             "name": "message",
             "summaryChars": 89,
             "schemaChars": 4872,
@@ -366,10 +360,16 @@
             "propertiesCount": 5
           },
           {
+            "name": "sessions_yield",
+            "summaryChars": 97,
+            "schemaChars": 60,
+            "propertiesCount": 1
+          },
+          {
             "name": "sessions_spawn",
             "summaryChars": 198,
-            "schemaChars": 922,
-            "propertiesCount": 16
+            "schemaChars": 1179,
+            "propertiesCount": 17
           },
           {
             "name": "subagents",
@@ -488,13 +488,13 @@
         ]
       }
     },
-    "cacheRead": 16256,
+    "cacheRead": 17728,
     "cacheWrite": 0,
     "totalTokensFresh": true,
     "lastTo": "heartbeat",
     "contextTokens": 200000,
-    "inputTokens": 88853,
-    "outputTokens": 473,
-    "totalTokens": 59336
+    "inputTokens": 40645,
+    "outputTokens": 305,
+    "totalTokens": 38181
   }
 }

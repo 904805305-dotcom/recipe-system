@@ -1,0 +1,135 @@
+{
+  "recipes": [
+    {
+      "id": 1773716176229,
+      "name": "香辣蟹柳棒",
+      "category": "鱼糜制品",
+      "subcategory": null,
+      "version": "v1.0.0",
+      "status": "已发布",
+      "notes": null,
+      "tags": [],
+      "ingredients": [
+        {
+          "ingredient_id": 1,
+          "amount": 1000,
+          "unit": "g",
+          "cost": 15.5
+        },
+        {
+          "ingredient_id": 2,
+          "amount": 50,
+          "unit": "g",
+          "cost": 0.115
+        },
+        {
+          "ingredient_id": 7,
+          "amount": 10,
+          "unit": "g",
+          "cost": 0.1
+        }
+      ],
+      "process": [
+        {
+          "action": "混合",
+          "description": "将鱼糜和辅料混合",
+          "time_min": 5,
+          "temperature": 20
+        },
+        {
+          "action": "成型",
+          "description": "成型为棒状",
+          "time_min": 3,
+          "temperature": 15
+        }
+      ],
+      "created_by": "admin",
+      "created_at": "2026-03-17T02:56:16.229Z",
+      "updated_at": "2026-03-17T02:56:16.229Z"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": 4,
+      "name": "料酒",
+      "category": "调味料",
+      "unit": "ml",
+      "cost_per_unit": 0.0005,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 8,
+      "name": "植物油",
+      "category": "辅料",
+      "unit": "ml",
+      "cost_per_unit": 0.0003,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 2,
+      "name": "淀粉",
+      "category": "辅料",
+      "unit": "g",
+      "cost_per_unit": 0.0023,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 7,
+      "name": "蟹味素",
+      "category": "调味料",
+      "unit": "g",
+      "cost_per_unit": 0.01,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 6,
+      "name": "裹粉",
+      "category": "辅料",
+      "unit": "g",
+      "cost_per_unit": 0.003,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 3,
+      "name": "食盐",
+      "category": "调味料",
+      "unit": "g",
+      "cost_per_unit": 0.0001,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 1,
+      "name": "鱼糜",
+      "category": "主料",
+      "unit": "g",
+      "cost_per_unit": 0.0155,
+      "supplier": "XX供应商",
+      "status": "正常"
+    },
+    {
+      "id": 5,
+      "name": "鸡蛋",
+      "category": "辅料",
+      "unit": "个",
+      "cost_per_unit": 0.01,
+      "supplier": "XX供应商",
+      "status": "正常"
+    }
+  ],
+  "versions": [
+    {
+      "id": 1773716176229,
+      "recipe_id": 1773716176229,
+      "version": "v1.0.0",
+      "changes": "创建配方",
+      "changed_by": "admin",
+      "changed_at": "2026-03-17T02:56:16.229Z"
+    }
+  ]
+}

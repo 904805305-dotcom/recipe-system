@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水产研发配方管理系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <div class="header">
+            <h1>🐟 水产研发配方管理系统</h1>
+            <p>管理调理腌制、裹粉、预炸、鱼糜制品等水产产品配方</p>
+        </div>
+
+        <!-- 筛选和操作栏 -->
+        <div class="card">
+            <div class="filter-bar">
+                <div class="filter-item">
+                    <label class="form-label">搜索配方</label>
+                    <input type="text" id="searchInput" class="form-control" placeholder="输入配方名称或关键词...">
+                </div>
+                <div class="filter-item">
+                    <label class="form-label">产品分类</label>
+                    <select id="categoryFilter" class="form-control">
+                        <option value="">全部分类</option>
+                        <option value="调理腌制">调理腌制</option>
+                        <option value="裹粉">裹粉</option>
+                        <option value="裹粉裹浆预炸">裹粉裹浆预炸</option>
+                        <option value="鱼糜制品">鱼糜制品</option>
+                    </select>
+                </div>
+                <div class="filter-item">
+                    <label class="form-label">状态</label>
+                    <select id="statusFilter" class="form-control">
+                        <option value="">全部状态</option>
+                        <option value="草稿">草稿</option>
+                        <option value="已发布">已发布</option>
+                        <option value="已归档">已归档</option>
+                    </select>
+                </div>
+            </div>
+            <div class="card-header" style="margin-top: 20px; border-top: 2px solid #f0f0f0; padding-top: 15px;">
+                <div class="card-title" style="font-size: 18px;">配方列表</div>
+                <div style="display: flex; gap: 10px;">
+                    <button class="btn btn-primary" onclick="showCreateModal()">
+                        ➕ 新建配方
+                    </button>
+                    <button class="btn btn-secondary" onclick="showCompareModal()">
+                        🔍 配方对比
+                    </button>
+                </div>
+            </div>
+
+            <!-- 配方列表 -->
+            <div id="recipeList" class="recipe-grid">
+                <!-- 配方卡片将通过 JavaScript 动态生成 -->
+            </div>
+
+            <!-- 空状态 -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <div class="empty-state-icon">📋</div>
+                <div class="empty-state-text">暂无配方数据</div>
+                <button class="btn btn-primary" onclick="showCreateModal()">创建第一个配方</button>
+            </div>
+        </div>
+
+        <!-- 统计信息 -->
+        <div class="card">
+            <div class="card-title" style="margin-bottom: 15px;">📊 系统统计</div>
+            <div id="stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <!-- 统计数据将通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 创建/编辑配方模态框 -->
+    <div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title" id="modalTitle">新建配方</div>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <form id="recipeForm" onsubmit="saveRecipe(event)">
+                <input type="hidden" id="recipeId">
+
+                <!-- 基本信息 -->
+                <div class="section-title">基本信息</div>
+                <div class="form-group">
+                    <label class="form-label">配方名称 *</label>
+                    <input type="text" id="recipeName" class="form-control" required placeholder="请输入配方名称">
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="form-group">
+                        <label class="form-label">产品分类 *</label>
+                        <select id="recipeCategory" class="form-control" required>
+                            <option value="">请选择</option>
+                            <option value="调理腌制">调理腌制</option>
+                            <option value="裹粉">裹粉</option>
+                            <option value="裹粉裹浆预炸">裹粉裹浆预炸</option>
+                            <option value="鱼糜制品">鱼糜制品</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">子分类</label>
+                        <input type="text" id="recipeSubcategory" class="form-control" placeholder="例如：蟹柳棒、调味鱼片">
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="form-group">
+                        <label class="form-label">状态</label>
+                        <select id="recipeStatus" class="form-control">
+                            <option value="草稿">草稿</option>
+                            <option value="已发布">已发布</option>
+                            <option value="已归档">已归档</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">标签</label>
+                        <input type="text" id="recipeTags" class="form-control" placeholder="用逗号分隔，如：爆款,高毛利">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">备注</label>
+                    <textarea id="recipeNotes" class="form-control" rows="3" placeholder="配方说明、注意事项等"></textarea>
+                </div>
+
+                <!-- 原料清单 -->
+                <div class="section-title">
+                    原料清单
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="addIngredientRow()" style="margin-left: 10px;">+ 添加原料</button>
+                </div>
+                <div id="ingredientList">
+                    <!-- 原料行将通过 JavaScript 动态生成 -->
+                </div>
+
+                <!-- 工艺流程 -->
+                <div class="section-title">
+                    工艺流程
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="addProcessRow()" style="margin-left: 10px;">+ 添加步骤</button>
+                </div>
+                <div id="processList">
+                    <!-- 工艺步骤将通过 JavaScript 动态生成 -->
+                </div>
+
+                <div style="margin-top: 30px; display: flex; gap: 10px; justify-content: flex-end;">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal()">取消</button>
+                    <button type="submit" class="btn btn-primary">保存配方</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 配方对比模态框 -->
+    <div id="compareModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">配方对比</div>
+                <button class="modal-close" onclick="closeCompareModal()">&times;</button>
+            </div>
+            <div id="compareContent">
+                <!-- 配方对比内容将通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
