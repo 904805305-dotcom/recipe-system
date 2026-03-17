@@ -185,6 +185,37 @@ app.get('/network-test', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/network-test.html'));
 });
 
+// 配方管理系统页面
+app.get('/recipe', (req, res) => {
+  res.sendFile(path.join(__dirname, '../public/recipe.html'));
+});
+
+// 配方管理系统 API - 获取配方列表
+app.get('/api/recipes', async (req, res) => {
+  try {
+    const recipeDataPath = path.join(__dirname, '../recipe-system/data/db.json');
+    const data = await fs.readFile(recipeDataPath, 'utf8');
+    const db = JSON.parse(data);
+    res.json(db.recipes || []);
+  } catch (e) {
+    console.error('Error reading recipes:', e);
+    res.json([]);
+  }
+});
+
+// 配方管理系统 API - 获取原料列表
+app.get('/api/ingredients', async (req, res) => {
+  try {
+    const recipeDataPath = path.join(__dirname, '../recipe-system/data/db.json');
+    const data = await fs.readFile(recipeDataPath, 'utf8');
+    const db = JSON.parse(data);
+    res.json(db.ingredients || []);
+  } catch (e) {
+    console.error('Error reading ingredients:', e);
+    res.json([]);
+  }
+});
+
 // 管理页面
 app.get('/admin', (req, res) => {
   res.sendFile(path.join(__dirname, '../public/admin.html'));
